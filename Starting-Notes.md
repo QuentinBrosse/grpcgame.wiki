@@ -8,4 +8,9 @@ It will be a monolith with as few libraries as possible.
 - ORM: [gorm](https://github.com/jinzhu/gorm)
 
 ## Infra
+
 - CI/CD: [Travis CI](https://travis-ci.com)
+
+
+## Dev Stack
+- Auto reload: [reflex](https://github.com/cespare/reflex)
