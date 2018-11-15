@@ -3,7 +3,7 @@
 It will be a monolith with as few libraries as possible.
 
 - HTTP: [net/http](https://golang.org/pkg/net/http)
-- HTTP: [Gorrial](http://www.gorillatoolkit.org)
+- HTTP: [Gorria](http://www.gorillatoolkit.org)
 - OAuth [gologin](https://github.com/dghubble/gologin)
 - ORM: [gorm](https://github.com/jinzhu/gorm)
 
