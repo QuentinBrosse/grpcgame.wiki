@@ -10,3 +10,6 @@ It will be a monolith with as few libraries as possible.
 ## Infra
 
 - CI/CD: [Travis CI](https://travis-ci.com)
+
+## Auth
+- https://jbrandhorst.com/post/grpc-auth/
