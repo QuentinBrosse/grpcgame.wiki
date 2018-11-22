@@ -12,4 +12,5 @@ It will be a monolith with as few libraries as possible.
 - CI/CD: [Travis CI](https://travis-ci.com)
 
 ## Auth
+- [Create local certif](https://github.com/linode/docs/blob/master/docs/security/ssl/create-a-self-signed-tls-certificate/index.md)
 - https://jbrandhorst.com/post/grpc-auth/
