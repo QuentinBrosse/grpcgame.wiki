@@ -13,4 +13,5 @@ It will be a monolith with as few libraries as possible.
 
 ## Auth
 - [Create local certif](https://github.com/linode/docs/blob/master/docs/security/ssl/create-a-self-signed-tls-certificate/index.md)
+- [Create CA + Signed Certifs](https://deliciousbrains.com/ssl-certificate-authority-for-local-https-development/)
 - https://jbrandhorst.com/post/grpc-auth/
