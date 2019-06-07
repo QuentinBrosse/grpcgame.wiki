@@ -1,4 +1,4 @@
-# Scw game
+# Game
 
 ## Golbal
 
